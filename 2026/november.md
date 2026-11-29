@@ -79,3 +79,6 @@ busy day
 
 **27 november 2026**
 travel day
+
+**28 november 2026**
+travel day x2
