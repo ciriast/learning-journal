@@ -85,3 +85,6 @@ travel day x2
 
 **29 november 2026**
 Nothing today, let's do some productive thing
+
+**30 november 2026**
+Only work
