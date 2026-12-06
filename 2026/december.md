@@ -9,3 +9,6 @@ Just working
 
 4-december-2026
 Just working, long week
+
+5-december-2026
+Rest
