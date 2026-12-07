@@ -15,3 +15,6 @@ Rest
 
 6-december-2026
 Working
+
+7-december-2026
+Only working today
