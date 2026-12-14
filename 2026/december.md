@@ -33,3 +33,6 @@ Long day
 
 12-december-2026
 travel day
+
+13-december-2026
+Another travel day
