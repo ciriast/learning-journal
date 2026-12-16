@@ -42,3 +42,6 @@ Working today
 
 15-december-2026
 Working hard to complete the assigments!
+
+16-december-2026
+This week I'll come back to my personal projects!
