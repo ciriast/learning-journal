@@ -48,3 +48,6 @@ This week I'll come back to my personal projects!
 
 17-december-2026
 Only work today, let's go!
+
+18-december-2026
+Continue working!
