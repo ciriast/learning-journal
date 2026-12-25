@@ -66,3 +66,6 @@ Awful day
 
 23-december-2026
 resting
+
+24-december-2026
+It’s Christmas Eve!
